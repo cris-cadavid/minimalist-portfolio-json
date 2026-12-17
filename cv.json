@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Cristian Camilo Cadavid Escarraga",
-    "label": "Full Stack Developer with over +5 years of experience, focused on frontend environment.",
+    "label": "Full Stack Developer with over 8 years of experience, focused on frontend environment.",
     "image": "/me.webp",
     "email": "cristian.cadavid45@gmail.com",
     "phone": "+57 3162717184",
     "url": "https://midu.dev",
-    "summary": "I am a developer with over five years of experience, specializing in backend with Django and NodeJS, and frontend with React and NextJS. I focus on creating intuitive interfaces and effective user experiences, delivering high-performance technical solutions. With fluent English and a comprehensive view of development, I enjoy collaborating in international teams and contributing to quality product building.",
+    "summary": "I am a developer with over eight years of experience, specializing in backend with Django and NodeJS, and frontend with React and NextJS. I focus on creating intuitive interfaces and effective user experiences, delivering high-performance technical solutions. With fluent English and a comprehensive view of development, I enjoy collaborating in international teams and contributing to quality product building.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -33,7 +33,7 @@
       "position": "Senior FrontEnd Developer",
       "url": "https://www.simetrik.com/",
       "startDate": "2021-11-16",
-      "endDate": null,
+      "endDate": "2026-11",
       "summary": "Fintech startup related to the transactional world through the big data reconciliation process of large startups such as Rappi, Mercado Libre, Uala, and traditional banking Bancolombia, SoftBank",
       "highlights": [
         "Create a custom linter by defining new work rules for the frontend team",
@@ -46,7 +46,7 @@
     },
     {
       "name": "Refacil",
-      "position": "Mid Backend Developer",
+      "position": "Senior Backend Developer",
       "url": "https://www.refacil.co/",
       "startDate": "2020-12-01",
       "endDate": "2021-11-15",
@@ -77,7 +77,7 @@
       "endDate": "2019-01-30",
       "summary": "Cercafe is an ecosystem made up of a team of entrepreneurs and collaborators dedicated from the beginning to the continuous improvement of the production, commercialization and marketing of the most exquisite pork protein, contributing to the nutrition, well-being and quality of life of people.",
       "highlights": [
-        "I created a complete system that worked as a PWA to manage farms and deburring plants.",
+        "I created a complete system that worked as a PWA to manage farms and meat processing (deboning) plants.",
         "I made the PWA system work in offline mode and synchronize the logs when detecting a stable connection.",
         "I created a system that helped control the entire flow of the food plant."
       ]
