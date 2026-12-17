@@ -1,16 +1,12 @@
-name: Sync and publish
+name: Sync projects
 
 on:
   schedule:
     - cron: "17 8 * * *" # cada día, 3:17 a. m. en Colombia
   workflow_dispatch:
-  push:
-    branches: [main]
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency: sync-projects
 
@@ -41,22 +37,3 @@ jobs:
             git commit --allow-empty -m "chore: keep scheduled sync alive"
             git push
           fi
-      - name: Construir el sitio
-        run: |
-          npm ci
-          BASE_PATH="/${GITHUB_REPOSITORY#*/}" npm run build
-        env:
-          ASTRO_TELEMETRY_DISABLED: "1"
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
-
-  deploy:
-    needs: sync
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - id: deploy
-        uses: actions/deploy-pages@v4
