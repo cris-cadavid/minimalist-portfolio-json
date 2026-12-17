@@ -5,7 +5,7 @@
     "image": "/me.webp",
     "email": "cristian.cadavid45@gmail.com",
     "phone": "+57 3162717184",
-    "url": "https://midu.dev",
+    "url": "https://cristian-cadavid.pages.dev/",
     "summary": "I am a developer with over eight years of experience, specializing in backend with Django and NodeJS, and frontend with React and NextJS. I focus on creating intuitive interfaces and effective user experiences, delivering high-performance technical solutions. With fluent English and a comprehensive view of development, I enjoy collaborating in international teams and contributing to quality product building.",
     "location": {
       "address": "",
@@ -66,7 +66,7 @@
       "endDate": "2020-12-01",
       "summary": "Transversal product of time management and management of communications with the client through detailed metrics. In addition to managing clients, quotes, billing, etc.",
       "highlights": [
-        "Create multiple custom modules for clients that were later passed as standard, increasing the platform's usage rate"
+        "Create multiple custom modules for clients that were later passed as standard"
       ]
     },
     {
@@ -85,9 +85,9 @@
   ],
   "education": [{
     "institution": "Servicio Nacional de Aprendizaje",
-    "url": "https://www.uoc.edu/portal/es/index.html",
+    "url": "https://www.sena.edu.co/",
     "area": "Information Systems Development",
-    "studyType": "Bachelor",
+    "studyType": "Technologist",
     "startDate": "2018",
     "endDate": "2019",
     "score": "4.0",
@@ -196,7 +196,7 @@
         "NodeJS",
         "Strapi"
       ],
-      "url": "https://codember.dev",
+      "url": "",
       "github": ""
     },
     {
@@ -208,7 +208,7 @@
         "NodeJS",
         "SQLite"
       ],
-      "url": "https://codember.dev"
+      "url": ""
     },
     {
       "name": "Coupon Manager",
