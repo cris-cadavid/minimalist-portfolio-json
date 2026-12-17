@@ -1,112 +1,99 @@
 {
   "basics": {
-    "name": "Miguel Ángel Durán",
-    "label": "Full Stack Developer con más de 15 años de experiencia & Creador de Contenido de Programación",
+    "name": "Cristian Camilo Cadavid Escarraga",
+    "label": "Full Stack Developer with over +5 years of experience, focused on frontend environment.",
     "image": "/me.webp",
-    "email": "miduga@gmail.com",
-    "phone": "+34 688888888",
+    "email": "cristian.cadavid45@gmail.com",
+    "phone": "+57 3162717184",
     "url": "https://midu.dev",
-    "summary": "+15 años de experiencia como Desarrollador Web. Actualmente soy Creador de Contenido y Divulgador sobre Programación. Vivo en Barcelona, España. He trabajado en diferentes entornos: desde acelerar el desarrollo de start-ups hasta liderando equipos de empresas multinacionales.",
+    "summary": "I am a developer with over five years of experience, specializing in backend with Django and NodeJS, and frontend with React and NextJS. I focus on creating intuitive interfaces and effective user experiences, delivering high-performance technical solutions. With fluent English and a comprehensive view of development, I enjoy collaborating in international teams and contributing to quality product building.",
     "location": {
       "address": "",
-      "postalCode": "08820",
-      "city": "el Prat de Llobregat",
-      "countryCode": "ES",
-      "region": "España"
+      "postalCode": "",
+      "city": "Bogotá",
+      "countryCode": "COL",
+      "region": "Colombia"
     },
     "profiles": [
       {
         "network": "LinkedIn",
-        "username": "midudev",
-        "url": "https://linkedin.com/in/midudev"
-      },
-      {
-        "network": "X",
-        "username": "midudev",
-        "url": "https://x.com/midudev"
+        "username": "Cristian Cadavid",
+        "url": "https://linkedin.com/in/cristian-cadavid"
       },
       {
         "network": "GitHub",
-        "username": "midudev",
-        "url": "https://github.com/midudev"
+        "username": "Cristian Cadavid",
+        "url": "https://github.com/cris-cadavid"
       }
     ]
   },
   "work": [
     {
-      "name": "midudev",
-      "position": "Divulgador sobre Programación Web",
-      "url": "https://twitch.tv/midudev",
-      "startDate": "2021-01-01",
-      "endDate": null,
-      "summary": "Streamer de programación más visto en Español en Twitch. +1 millón de seguidores entre todas mis redes sociales. Reconocido por Google, Microsoft y GitHub por mi impacto en la comunidad de desarrolladores.",
-      "highlights": [
-        "Started the company"
-      ]
-    },
-    {
-      "name": "Adevinta",
-      "position": "Lead Frontend Architect",
-      "url": "https://twitch.tv/midudev",
-      "startDate": "2016-06-01",
-      "endDate": "2022-09-01",
-      "summary": "Lideré una convergencia técnica entre diferentes productos y migramos una arquitectura monolítica a otra más flexible y optimizada. Fomenté buenas prácticas y mejoras en la cultura de rendimiento, además de la entrega rápida de valor a los usuarios.",
-      "highlights": [
-        "Started the company"
-      ]
-    },
-    {
-      "name": "Hubii",
+      "name": "Simetrik",
       "position": "Senior FrontEnd Developer",
-      "startDate": "2011-03-01",
-      "endDate": "2016-05-01",
-      "summary": "Desarrollé una plataforma de noticias geolocalizadas y una API para consumir la información. Escalé los servicios para soportar la carga de más de cientos de miles de peticiones al día. Recorté los tiempos de entrega y despliegues a producción a la mitad. Colaboré con Mozilla y Telefónica para desarrollar la primera app para televisores con FirefoxOS.",
+      "url": "https://www.simetrik.com/",
+      "startDate": "2021-11-16",
+      "endDate": null,
+      "summary": "Fintech startup related to the transactional world through the big data reconciliation process of large startups such as Rappi, Mercado Libre, Uala, and traditional banking Bancolombia, SoftBank",
       "highlights": [
-        "Started the company"
+        "Create a custom linter by defining new work rules for the frontend team",
+        "Improve the architecture of the Data Analytics product by applying the repository design pattern",
+        "Optimize module independence from the platform by using aliases and restricting utils with typescript",
+        "Create a financial consolidation system by managing large databases",
+        "Create a CLI for the FrontEnd team that helps in standardizing the creation of platform modules and views",
+        "Support the proposal to standardize system translations"
+      ]
+    },
+    {
+      "name": "Refacil",
+      "position": "Mid Backend Developer",
+      "url": "https://www.refacil.co/",
+      "startDate": "2020-12-01",
+      "endDate": "2021-11-15",
+      "summary": "Fintech startup with more than 5 years in the market. Our founders have +20 years of experience in the payments and digital products sector. At Refácil, we offer technological solutions to micro businesses, SMEs and large companies through a transactional ecosystem.",
+      "highlights": [
+        "Create a sales Bot on WhatsApp",
+        "Create the PSE payment portal integration",
+        "Create the integration of systems for electronic payments of the entire Colombian Caribbean coast",
+        "Create the integration for the management of one of the largest sports betting houses in Colombia"
+      ]
+    },
+    {
+      "name": "Siesa CRM",
+      "position": "Senior BackEnd Developer",
+      "url": "https://www.siesa.com/",
+      "startDate": "2019-02-01",
+      "endDate": "2020-12-01",
+      "summary": "Transversal product of time management and management of communications with the client through detailed metrics. In addition to managing clients, quotes, billing, etc.",
+      "highlights": [
+        "Create multiple custom modules for clients that were later passed as standard, increasing the platform's usage rate"
+      ]
+    },
+    {
+      "name": "Cercafe",
+      "position": "Full Stack Developer",
+      "url": "https://cercafe.com/",
+      "startDate": "2018-06-01",
+      "endDate": "2019-01-30",
+      "summary": "Cercafe is an ecosystem made up of a team of entrepreneurs and collaborators dedicated from the beginning to the continuous improvement of the production, commercialization and marketing of the most exquisite pork protein, contributing to the nutrition, well-being and quality of life of people.",
+      "highlights": [
+        "I created a complete system that worked as a PWA to manage farms and deburring plants.",
+        "I made the PWA system work in offline mode and synchronize the logs when detecting a stable connection.",
+        "I created a system that helped control the entire flow of the food plant."
       ]
     }
   ],
-  "volunteer": [{
-    "organization": "Organization",
-    "position": "Volunteer",
-    "url": "https://organization.com/",
-    "startDate": "2012-01-01",
-    "endDate": "2013-01-01",
-    "summary": "Description…",
-    "highlights": [
-      "Awarded 'Volunteer of the Month'"
-    ]
-  }],
   "education": [{
-    "institution": "Universitat Oberta de Catalunya",
+    "institution": "Servicio Nacional de Aprendizaje",
     "url": "https://www.uoc.edu/portal/es/index.html",
-    "area": "Ingeniero de Software",
+    "area": "Information Systems Development",
     "studyType": "Bachelor",
-    "startDate": "2003-01-01",
-    "endDate": "2009-01-01",
+    "startDate": "2018",
+    "endDate": "2019",
     "score": "4.0",
     "courses": [
       "DB1101 - Basic SQL"
     ]
-  }],
-  "awards": [{
-    "title": "Award",
-    "date": "2014-11-01",
-    "awarder": "Company",
-    "summary": "There is no spoon."
-  }],
-  "certificates": [{
-    "name": "Certificate",
-    "date": "2021-11-07",
-    "issuer": "Company",
-    "url": "https://certificate.com"
-  }],
-  "publications": [{
-    "name": "Publication",
-    "publisher": "Company",
-    "releaseDate": "2014-10-01",
-    "url": "https://publication.com",
-    "summary": "Description…"
   }],
   "skills": [
     {
@@ -145,8 +132,8 @@
       ]
     },
     {
-      "name": "Node",
-      "level": "Avanzado",
+      "name": "NodeJS",
+      "level": "Master",
       "keywords": [
         "Desarrollo Web", "Backend", "JavaScript", "Servidor"
       ]
@@ -197,79 +184,64 @@
       "fluency": "Advanced"
     }
   ],
-  "interests": [{
-    "name": "Wildlife",
-    "keywords": [
-      "Ferrets",
-      "Unicorns"
-    ]
-  }],
-  "references": [{
-    "name": "Jane Doe",
-    "reference": "Reference…"
-  }],
   "projects": [
     {
-      "name": "mars.codes",
-      "isActive": true,
-      "description": "Historia interactiva con retos de programación para viajar a Marte",
+      "name": "Ecommerce farm El Recreo",
+      "isActive": false,
+      "description": "Coming soon",
       "highlights": [
-        "Elige tu propia aventura",
-        "En desarrollo"
+        "React",
+        "Ecommerce",
+        "JavaScript & TypeScript",
+        "NodeJS",
+        "Strapi"
       ],
-      "url": "https://mars.codes"
+      "url": "https://codember.dev",
+      "github": ""
     },
     {
-      "name": "AdventJS",
-      "isActive": true,
-      "description": "Retos de programación en JavaScript para cada día de diciembre hasta Navidad",
+      "name": "El Recreo Farm Manager",
+      "isActive": false,
+      "description": "Coming soon",
       "highlights": [
-        "+1 millón de visitas",
-        "Multidioma",
-        "JavaScript & TypeScript"
-      ],
-      "url": "https://advent.js/dev"
-    },
-    {
-      "name": "Codember",
-      "isActive": true,
-      "description": "Juego interactivo de programación con retos y secretos",
-      "highlights": [
-        "+2000 usuarios activos",
-        "Retos para cualquier lenguaje"
+        "React",
+        "NodeJS",
+        "SQLite"
       ],
       "url": "https://codember.dev"
     },
     {
-      "name": "codi.link",
+      "name": "Coupon Manager",
       "isActive": true,
-      "description": "Playground de código HTML, CSS y JavaScript para compartir",
+      "description": "Online Coupon or Electronic Pin Manager",
       "highlights": [
-        "100k visitas al mes",
-        "Desarrollado por la comunidad"
+        "React",
+        "NodeJS"
       ],
-      "url": "https://codi.link",
-      "github": "https://github.com/midudev/codi.link"
+      "url": "https://cristian-tiquetes.netlify.app/#"
     },
     {
-      "name": "Pruebas Técnicas",
+      "name": "Management report",
       "isActive": true,
-      "description": "Lista de pruebas técnicas de empresas para practicar programación",
+      "description": " Semiannual Food Bank Management Report",
       "highlights": [
-        "100% gratuito",
-        "+500 soluciones de la comunidad"
+        "Chartjs",
+        "Vite",
+        "JavaScript",
+        "En desarrollo"
       ],
-      "url": "https://pruebastecnicas.com",
-      "github": "https://github.com/midudev/pruebas-tecnicas"
+      "url": "https://managementreport.pages.dev/"
     },
     {
-      "name": "miduConf",
-      "description": "Conferencia de programación en streaming para la comunidad hispanohablante con charlas top",
+      "name": " Food Bank Landing Page",
+      "isActive": true,
+      "description": " Food Bank home page",
       "highlights": [
-        "+15k tickets repartidos",
-        "+50k espectadores en directo"
+        "Astro",
+        "Templates",
+        "JavaScript & TypeScript"
       ],
-      "url": "https://miduconf.com"
+      "url": "https://bdac.pages.dev/"
     }
   ]
 }

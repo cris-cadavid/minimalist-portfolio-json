@@ -22,6 +22,7 @@ const linkedInfo = profiles.find(({ network }) => network === "LinkedIn")
 const linkedUrl = linkedInfo?.url
 
 const printInfo = [email, phone, linkedUrl].filter(Boolean).join(" • ")
+const base = import.meta.env.BASE_URL.replace(/\/$/, "")
 ---
 
 <Section>
@@ -80,7 +81,7 @@ const printInfo = [email, phone, linkedUrl].filter(Boolean).join(" • ")
       </footer>
     </div>
     <figure>
-      <img src={image} alt={name} />
+      <img src={image.startsWith("/") ? base + image : image} alt={name} />
     </figure>
   </div>
 </Section>

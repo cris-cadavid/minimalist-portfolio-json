@@ -4,7 +4,7 @@ import Section from "../Section.astro"
 import { work } from "@cv"
 ---
 
-<Section title="Experiencia laboral">
+<Section title="Experience">
   <ul>
     {
       work.map(
@@ -32,6 +32,11 @@ import { work } from "@cv"
 
                 <footer>
                   <p>{summary}</p>
+                  <ul class="highlightlist">{highlights.map((highlit) => {
+                    return (
+                      <li>{highlit}</li>
+                    )
+                  })}</ul>
                 </footer>
               </article>
             </li>
@@ -47,6 +52,14 @@ import { work } from "@cv"
     display: flex;
     flex-direction: column;
     gap: 32px;
+  }
+
+  .highlightlist {
+    padding: 1rem;
+    list-style-type: disc;
+    text-align: justify;
+    font-size: small;
+    font-weight: 400;
   }
 
   article h3 {

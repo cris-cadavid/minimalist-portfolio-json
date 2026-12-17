@@ -8,6 +8,7 @@ interface Props {
 const { title } = Astro.props
 
 const { image, summary } = basics
+const base = import.meta.env.BASE_URL.replace(/\/$/, "")
 ---
 
 <!doctype html>
@@ -17,8 +18,8 @@ const { image, summary } = basics
     <title>{title}</title>
     <meta name="description" content={summary} />
     <meta name="viewport" content="width=device-width" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preload" as="image" href={image} />
+    <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
+    <link rel="preload" as="image" href={image.startsWith("/") ? base + image : image} />
   </head>
   <body>
     <slot />

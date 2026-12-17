@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Renting Houses",
+    "isActive": true,
+    "description": "Administración de propiedades en arriendo para pequeños propietarios (Colombia). Backend: Django 5.2 + DRF + PostgreSQL (SQLite en dev).",
+    "highlights": [
+      "Python",
+      "TypeScript",
+      "CSS",
+      "JavaScript"
+    ],
+    "url": "https://github.com/cris-cadavid/renting-houses",
+    "github": "https://github.com/cris-cadavid/renting-houses"
+  },
+  {
+    "name": "Generic Manage Clients",
+    "isActive": true,
+    "description": "SaaS genérico para negocios con clientes recurrentes: clientes → reservas → visitas → deberían volver → WhatsApp (wa.me).",
+    "highlights": [
+      "TypeScript",
+      "JavaScript",
+      "Dockerfile",
+      "CSS"
+    ],
+    "url": "https://github.com/cris-cadavid/generic-manage-clients",
+    "github": "https://github.com/cris-cadavid/generic-manage-clients"
+  },
+  {
+    "name": "Restaurantes SaaS",
+    "isActive": true,
+    "description": "MVP SaaS multi-tenant: menú digital → QR → pedidos → cocina → inventario → métricas → reputación.",
+    "highlights": [
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "CSS"
+    ],
+    "url": "https://github.com/cris-cadavid/restaurantes-saas",
+    "github": "https://github.com/cris-cadavid/restaurantes-saas"
+  },
+  {
+    "name": "Red Solidaria",
+    "isActive": true,
+    "description": "Aplicación web para la captura del Registro Unifamiliar de Emergencias.",
+    "highlights": [
+      "JavaScript",
+      "HTML"
+    ],
+    "url": "https://github.com/cris-cadavid/red-solidaria",
+    "github": "https://github.com/cris-cadavid/red-solidaria"
+  }
+]

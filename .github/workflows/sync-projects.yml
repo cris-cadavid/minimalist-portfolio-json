@@ -1,0 +1,57 @@
+name: Sync and publish
+
+on:
+  schedule:
+    - cron: "17 8 * * *" # cada día, 3:17 a. m. en Colombia
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency: sync-projects
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generar proyectos
+        run: node scripts/sync-projects.mjs
+        env:
+          PORTFOLIO_USER: ${{ github.repository_owner }}
+          # PORTFOLIO_TOKEN es opcional: solo hace falta para incluir repos privados.
+          GITHUB_TOKEN: ${{ secrets.PORTFOLIO_TOKEN || github.token }}
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/projects.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync projects"
+            git push
+          elif [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -gt $(( 45 * 86400 )) ]; then
+            # GitHub desactiva los cron tras 60 días sin actividad en el repo.
+            git commit --allow-empty -m "chore: keep scheduled sync alive"
+            git push
+          fi
+      - name: Construir el sitio
+        run: |
+          npm ci
+          BASE_PATH="/${GITHUB_REPOSITORY#*/}" npm run build
+        env:
+          ASTRO_TELEMETRY_DISABLED: "1"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4

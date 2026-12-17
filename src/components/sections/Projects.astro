@@ -2,10 +2,19 @@
 import GitHub from "@/icons/GitHub.astro"
 import Section from "../Section.astro"
 
-import { projects } from "@cv"
+import { projects as manualProjects } from "@cv"
+import syncedProjects from "@/data/projects.json"
+
+// Los de GitHub van primero; un proyecto de cv.json con el mismo nombre lo reemplaza.
+const key = (name: string) => name.trim().toLowerCase()
+const manualNames = new Set(manualProjects.map(({ name }) => key(name)))
+const projects = [
+  ...syncedProjects.filter(({ name }) => !manualNames.has(key(name))),
+  ...manualProjects,
+]
 ---
 
-<Section title="Proyectos">
+<Section title="Projects">
   <ul>
     {
       projects.map(
@@ -15,9 +24,13 @@ import { projects } from "@cv"
               <article>
                 <header>
                   <h3>
-                    <a href={url} title={`Ver el proyecto ${name}`}>
-                      {name}
-                    </a>
+                    {url ? (
+                      <a href={url} title={`Ver el proyecto ${name}`}>
+                        {name}
+                      </a>
+                    ) : (
+                      name
+                    )}
                     {isActive && <span>•</span>}
                     {github && (
                       <a
